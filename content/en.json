@@ -252,8 +252,6 @@
     "cardAlt": "Marketplace List showing the current products and purchase total screen",
     "privacyLink": "Privacy Policy",
     "termsLink": "Terms of Use",
-    "legalLinksLabel": "App legal information",
-    "backToApp": "Back to Marketplace List",
-    "policyContents": "On this page"
+    "legalLinksLabel": "App legal information"
   }
 }

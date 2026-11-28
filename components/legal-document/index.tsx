@@ -11,6 +11,11 @@ type LegalDocumentProps = {
   backLabel: string
   contentsLabel: string
   theme?: 'oddword' | 'marketplace'
+  backLocale?: 'pt' | 'en'
+  lang?: string
+  languageName?: string
+  languageNavLabel?: string
+  languageLinks?: { href: string; label: string; name: string; lang: string; current: boolean }[]
 }
 
 const slugify = (text: string) =>
@@ -47,7 +52,10 @@ const themes = {
   }
 }
 
-export const LegalDocument = ({ markdown, updatedAt, productName, backHref, backLabel, contentsLabel, theme = 'oddword' }: LegalDocumentProps) => {
+export const LegalDocument = ({
+  markdown, updatedAt, productName, backHref, backLabel, contentsLabel, theme = 'oddword',
+  backLocale, lang = 'pt-BR', languageName = 'Português (Brasil)', languageNavLabel, languageLinks
+}: LegalDocumentProps) => {
   const colors = themes[theme]
   const focusStyle = `focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 ${colors.focus}`
   const markdownComponents: Components = {
@@ -64,7 +72,7 @@ export const LegalDocument = ({ markdown, updatedAt, productName, backHref, back
       return <a href={href} target={isExternal ? '_blank' : undefined} rel={isExternal ? 'noreferrer' : undefined} className={`font-medium underline underline-offset-4 transition hover:text-white-500 ${colors.link} ${focusStyle}`}>{children}</a>
     },
     ul: ({ children }) => <ul className={`mt-4 list-disc space-y-2 pl-6 text-base leading-7 ${colors.body} ${colors.markers}`}>{children}</ul>,
-    ol: ({ children }) => <ol className={`mt-4 list-decimal space-y-2 pl-6 text-base leading-7 ${colors.body} ${colors.orderedMarkers}`}>{children}</ol>,
+    ol: ({ children, start }) => <ol start={start} className={`mt-4 list-decimal space-y-2 pl-6 text-base leading-7 ${colors.body} ${colors.orderedMarkers}`}>{children}</ol>,
     li: ({ children }) => <li className="pl-1">{children}</li>,
     hr: () => <hr className="my-10 border-white/10" />,
     table: ({ children }) => <div className="mt-7 overflow-x-auto rounded-2xl border border-white/10"><table className="w-full min-w-[680px] border-collapse text-left text-sm">{children}</table></div>,
@@ -75,14 +83,32 @@ export const LegalDocument = ({ markdown, updatedAt, productName, backHref, back
   const sections = markdown.match(/^## .+$/gm)?.map((heading) => heading.replace(/^##\s+/, '')) ?? []
 
   return (
-    <main lang="pt-BR" className={`min-h-screen text-white-500 ${colors.main}`}>
+    <main lang={lang} className={`min-h-screen text-white-500 ${colors.main}`}>
       <header className={`border-b border-white/[0.08] ${colors.header}`}>
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-5 sm:px-6 sm:py-6 lg:px-10">
-          <Link href={backHref} className={`inline-flex min-w-0 items-center gap-3 text-sm font-semibold text-white-300 transition hover:text-white-500 ${focusStyle}`}>
+          <Link href={backHref} locale={backLocale} className={`inline-flex min-w-0 items-center gap-3 text-sm font-semibold text-white-300 transition hover:text-white-500 ${focusStyle}`}>
             <span className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.04]"><FaArrowLeft aria-hidden="true" /></span>
             <span>{backLabel}</span>
           </Link>
-          <span className={`shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold ${colors.badge}`}>Português (Brasil)</span>
+          {languageLinks ? (
+            <nav aria-label={languageNavLabel} className="flex shrink-0 items-center gap-1 rounded-full border border-white/10 p-1">
+              {languageLinks.map((language) => (
+                <a
+                  key={language.href}
+                  href={language.href}
+                  hrefLang={language.lang}
+                  lang={language.lang}
+                  title={language.name}
+                  aria-current={language.current ? 'page' : undefined}
+                  className={`rounded-full px-3 py-1.5 text-xs font-semibold transition ${language.current ? `border ${colors.badge}` : `border border-transparent hover:text-white-500 ${colors.muted}`} ${focusStyle}`}
+                >
+                  {language.label}
+                </a>
+              ))}
+            </nav>
+          ) : (
+            <span className={`shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold ${colors.badge}`}>{languageName}</span>
+          )}
         </div>
       </header>
 
@@ -110,7 +136,7 @@ export const LegalDocument = ({ markdown, updatedAt, productName, backHref, back
       </div>
 
       <footer className={`border-t border-white/[0.08] px-4 py-8 text-center text-sm sm:px-6 ${colors.muted}`}>
-        <Link href={backHref} className={`font-semibold underline underline-offset-4 hover:text-white-500 ${colors.link} ${focusStyle}`}>{backLabel}</Link>
+        <Link href={backHref} locale={backLocale} className={`font-semibold underline underline-offset-4 hover:text-white-500 ${colors.link} ${focusStyle}`}>{backLabel}</Link>
       </footer>
     </main>
   )

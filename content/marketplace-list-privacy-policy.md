@@ -1,354 +1,223 @@
 # Política de Privacidade — Lista de Compras
 
 **Data de vigência:** 16/07/2025  
-**Última atualização:** 27/04/2026
+**Última atualização:** 17/11/2026 (aplicativo a partir da versão 6.1.4)
 
-A sua privacidade é importante para nós.
+## Introdução
 
-Esta Política de Privacidade explica como o aplicativo **Lista de Compras** trata informações relacionadas aos usuários, quais serviços de terceiros são utilizados, para quais finalidades os dados podem ser tratados, quais informações ficam disponíveis ao responsável pelo aplicativo e quais são os seus direitos nos termos da Lei Geral de Proteção de Dados Pessoais — **Lei nº 13.709/2018 — LGPD**.
+Esta Política de Privacidade explica como o aplicativo **Lista de Compras** (também apresentado como **Marketplace List**) trata dados pessoais, para quais finalidades, com quais bases legais, com quem eles são compartilhados, por quanto tempo são mantidos e como você pode exercer seus direitos nos termos da Lei Geral de Proteção de Dados Pessoais — **Lei nº 13.709/2018 — LGPD**. Ela complementa os [Termos de Uso](./termos-de-uso) do aplicativo.
 
-O aplicativo **Lista de Compras** não solicita diretamente dados pessoais identificáveis, como nome, e-mail, CPF, telefone, endereço ou localização precisa. No entanto, o aplicativo utiliza serviços de terceiros, como **Firebase**, **Google AdMob** e **Google User Messaging Platform SDK — UMP**, que podem coletar, tratar ou armazenar automaticamente determinadas informações técnicas, de uso, diagnóstico, publicidade e preferências de consentimento/privacidade, conforme suas próprias políticas, configurações e responsabilidades.
+O aplicativo foi pensado para tratar o mínimo de dados possível:
 
-O responsável pelo aplicativo não possui acesso direto aos dados brutos individualizados coletados por esses serviços. O acesso se limita às informações disponibilizadas pelas próprias plataformas, como painéis, relatórios, métricas agregadas, diagnósticos, eventos de uso, informações de desempenho, relatórios de anúncios e informações relacionadas ao status de consentimento, quando disponibilizadas pela plataforma.
+- **não há cadastro, conta ou login**, e o aplicativo não solicita diretamente nome, CPF, telefone, endereço ou localização precisa;
+- **as listas, despensas e demais informações que você cria ficam no seu dispositivo** e não são enviadas ao responsável pelo aplicativo;
+- a leitura de notas fiscais e a entrada por voz são processadas **no próprio dispositivo**;
+- o único servidor próprio do aplicativo é usado **apenas para verificar assinaturas Premium**.
 
-Ao utilizar o aplicativo **Lista de Compras**, você declara estar ciente das práticas descritas nesta Política.
+Para funcionar, o aplicativo utiliza serviços de terceiros — **Firebase Analytics**, **Firebase Crashlytics**, **Firebase In-App Messaging**, **Google AdMob**, **Google User Messaging Platform SDK — UMP**, **Google Play Billing** e **Google ML Kit / Google Play Services** —, que tratam informações conforme suas próprias políticas. O responsável pelo aplicativo não tem acesso aos dados brutos individualizados coletados por esses serviços: o acesso se limita a painéis, relatórios, métricas agregadas e diagnósticos disponibilizados pelas próprias plataformas.
 
----
+Na abertura do aplicativo, você é convidado a aceitar os Termos de Uso e esta Política. Leia este documento com atenção: ele descreve quando, quais e por que dados são tratados em cada situação de uso. Quando a lei exigir consentimento específico para alguma finalidade, ele será solicitado à parte e poderá ser revogado.
 
-## 1. Identificação do responsável
+## Controlador e encarregado pelo tratamento de dados
 
-O aplicativo **Lista de Compras** é desenvolvido e mantido por:
+O aplicativo **Lista de Compras** é desenvolvido e mantido por **Lucas Alvarenga**, que atua como **controlador** dos dados pessoais tratados no contexto do aplicativo — ou seja, é quem decide sobre as finalidades e os meios desse tratamento.
 
-**Responsável pelo aplicativo:** Lucas Alvarenga  
-**E-mail para contato:** hello@alvarenga.dev
+Lucas Alvarenga também é o **encarregado pelo tratamento de dados pessoais** e o canal de comunicação com os titulares e com a Autoridade Nacional de Proteção de Dados — ANPD.
 
-Para fins desta Política, o contato acima também poderá ser utilizado como canal para solicitações relacionadas à privacidade, proteção de dados pessoais e exercício de direitos previstos na LGPD.
+**E-mail:** hello@alvarenga.dev
 
----
+Use esse contato para dúvidas sobre esta Política, para exercer seus direitos ou para relatar qualquer preocupação sobre o tratamento dos seus dados.
 
-## 2. Escopo desta Política
+## Categorias, finalidades e bases legais do tratamento
 
-Esta Política se aplica ao uso do aplicativo **Lista de Compras**, incluindo suas funcionalidades, recursos internos, integrações com serviços de terceiros, análise de uso, diagnóstico de falhas, comunicação dentro do aplicativo, gerenciamento de consentimento e exibição de anúncios.
+Os dados tratados dependem de como você usa o aplicativo. As situações abaixo indicam, para cada uso, quais dados são tratados, para quê, com qual base legal, se o fornecimento é obrigatório e por quanto tempo os dados são mantidos. O aplicativo não toma decisões automatizadas que produzam efeitos jurídicos ou afetem significativamente você com base nesses dados.
 
-Esta Política não se aplica a sites, aplicativos, serviços, anúncios ou plataformas de terceiros que possuam suas próprias políticas de privacidade. Quando o usuário interagir com serviços externos, anúncios ou links de terceiros, recomendamos a leitura das respectivas políticas de privacidade.
+### Quando você cria listas, despensas e outros registros
 
----
+**Dados tratados:** nomes de listas, produtos, categorias e estabelecimentos; quantidade, peso, valor e orçamento; observações e dicas de compra; despensas, produtos em estoque, datas e informações de reposição; preferências de exibição, tema e notificações.
 
-## 3. Termos importantes
+**Onde ficam:** **somente no seu dispositivo**. Essas informações não são enviadas ao responsável pelo aplicativo nem ao servidor de verificação.
 
-Para facilitar a compreensão desta Política, adotamos os seguintes conceitos:
+**Finalidade e base legal:** permitir o funcionamento das funcionalidades que você utiliza — **execução de contrato** (art. 7º, V, da LGPD).
 
-**Dado pessoal:** informação relacionada a pessoa natural identificada ou identificável.
+**Fornecimento:** voluntário, mas necessário para usar as funcionalidades correspondentes.
 
-**Tratamento de dados:** toda operação realizada com dados pessoais, como coleta, armazenamento, uso, acesso, análise, compartilhamento, eliminação ou qualquer outra forma de utilização.
+**Retenção:** até que você apague os registros no aplicativo, limpe os dados do aplicativo ou o desinstale.
 
-**Titular:** pessoa natural a quem os dados pessoais se referem.
+Recomendamos não inserir nos campos livres informações sensíveis ou desnecessárias, como dados de saúde, documentos, senhas, dados financeiros confidenciais ou informações de terceiros.
 
-**Controlador:** pessoa natural ou jurídica responsável pelas decisões referentes ao tratamento de dados pessoais.
+### Quando você importa uma nota fiscal (Beta)
 
-**Operador:** pessoa natural ou jurídica que realiza o tratamento de dados pessoais em nome do controlador.
+**Dados tratados:** a imagem da nota fiscal, capturada pelo scanner de documentos do Google Play Services, e o texto reconhecido nela pelo Google ML Kit. Notas fiscais podem conter dados pessoais, como CPF, nome do estabelecimento e forma de pagamento.
 
-**Serviços de terceiros:** ferramentas, SDKs, plataformas ou serviços externos integrados ao aplicativo, como Firebase, Google AdMob e Google User Messaging Platform SDK — UMP.
+**Onde ficam:** o processamento ocorre **no próprio dispositivo**. A imagem e o texto da nota **não são enviados** ao responsável pelo aplicativo. Você revisa os itens reconhecidos, e apenas os itens que confirmar são salvos na lista.
 
-**Dados agregados:** informações estatísticas ou agrupadas que, por si só, não permitem identificar diretamente um usuário específico.
+**Finalidade e base legal:** reconhecer produtos e preços para preencher a lista — **execução de contrato** (art. 7º, V).
 
-**Consentimento:** manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados pessoais para uma finalidade determinada, quando essa base legal for aplicável.
+**Fornecimento:** voluntário; o recurso é opcional.
 
----
+### Quando você dita itens por voz
 
-## 4. Dados tratados no contexto do aplicativo
+**Dados tratados:** a sua fala, apenas enquanto você usa o botão de voz da Lista inteligente.
 
-O aplicativo **Lista de Compras** não solicita diretamente informações como:
+**Onde ficam:** o reconhecimento é feito pelo serviço de reconhecimento **no dispositivo** do Android. O áudio **não é gravado nem enviado** ao responsável pelo aplicativo.
 
-- nome;
-- e-mail;
-- CPF;
-- telefone;
-- endereço;
-- localização precisa;
-- documentos pessoais;
-- dados bancários;
-- dados sensíveis.
+**Finalidade e base legal:** transformar a fala em itens da lista — **execução de contrato** (art. 7º, V).
 
-No entanto, alguns serviços de terceiros integrados ao aplicativo podem coletar, tratar ou armazenar automaticamente determinadas informações técnicas, de uso, diagnóstico, publicidade e preferências de consentimento/privacidade, como:
+**Fornecimento:** voluntário; o recurso é opcional e depende da permissão de microfone.
 
-- informações sobre o dispositivo, como modelo, sistema operacional, idioma, versão do aplicativo e identificadores técnicos;
-- identificadores de publicidade, quando disponíveis e permitidos pelas configurações do dispositivo;
-- informações sobre instalação, abertura e uso do aplicativo;
-- eventos de uso, como telas acessadas, interações e funcionalidades utilizadas;
-- informações de desempenho, estabilidade, falhas, travamentos e erros;
-- dados necessários para exibição, medição, limitação, prevenção de fraudes, personalização ou não personalização de anúncios;
-- informações relacionadas às escolhas de consentimento e preferências de privacidade exibidas ou gerenciadas por meio do Google User Messaging Platform SDK — UMP, quando aplicável.
+### Quando você faz backup dos seus dados
 
-O responsável pelo aplicativo não possui acesso direto aos dados brutos individualizados eventualmente coletados por esses serviços. O acesso ocorre apenas por meio de painéis, relatórios, métricas, diagnósticos e informações disponibilizadas pelas próprias plataformas utilizadas.
+**Dados tratados:** um arquivo com suas listas, histórico, despensas e preferências, criado quando você exporta os dados ou ativa o backup automático.
 
----
+**Onde ficam:** na pasta que você escolher. Se ela pertencer a um serviço de armazenamento em nuvem (por exemplo, Google Drive), o arquivo ficará sob responsabilidade desse serviço e de sua política de privacidade. **O responsável pelo aplicativo não tem acesso aos arquivos de backup.**
 
-## 5. Dados inseridos pelo usuário no aplicativo
+**Finalidade e base legal:** permitir que você guarde e restaure seus dados — **execução de contrato** (art. 7º, V).
 
-O aplicativo permite que o usuário insira informações relacionadas às suas listas de compras, como:
+**Fornecimento:** voluntário.
 
-- nome de produtos;
-- quantidade;
-- peso;
-- valor;
-- observações ou dicas de compra.
+**Retenção:** o arquivo permanece no local escolhido até que você o exclua.
 
-Essas informações são utilizadas para o funcionamento principal do aplicativo.
+### Quando você usa o aplicativo: análise de uso e diagnóstico
 
-Quando armazenadas localmente no dispositivo, essas informações permanecem no próprio aparelho do usuário, salvo se alguma funcionalidade futura de sincronização, backup em nuvem, conta de usuário ou compartilhamento online for implementada e devidamente informada em atualização desta Política.
+**Dados tratados:** informações técnicas do dispositivo (modelo, sistema operacional, idioma, versão do aplicativo e identificadores técnicos); informações sobre instalação e abertura do aplicativo; telas visitadas e eventos de uso; informações de desempenho, falhas, travamentos e erros.
 
-Recomendamos que o usuário não insira nos campos livres do aplicativo informações pessoais sensíveis ou desnecessárias, como dados de saúde, documentos, senhas, dados financeiros confidenciais ou informações de terceiros.
+**Serviços envolvidos:**
 
----
+- **Firebase Analytics** — a coleta fica **desativada por padrão** e só é ativada depois que você aceita os Termos de Uso e esta Política. O aplicativo registra apenas telas e eventos de um catálogo predefinido — como criação e edição de listas e itens, conclusão e repetição de compras, uso da lista inteligente e da importação de nota fiscal, exportação e importação de backup, progresso em tutoriais e interações com a oferta Premium (por exemplo, plano escolhido e resultado da contratação). Esses eventos **não incluem** nomes de produtos, valores, nomes de listas, textos digitados, imagens ou áudio.
+- **Firebase Crashlytics** — relatórios técnicos de falhas, travamentos e erros.
+- **Firebase In-App Messaging** — exibição de avisos, orientações e novidades dentro do aplicativo, podendo usar eventos de uso para decidir quando mostrar uma mensagem.
 
-## 6. Serviços de terceiros utilizados
+**Finalidade e base legal:** entender de forma estatística como o aplicativo é usado, corrigir falhas e melhorar estabilidade, desempenho e experiência — **legítimo interesse** (art. 7º, IX).
 
-O aplicativo **Lista de Compras** utiliza serviços de terceiros fornecidos pelo Google/Firebase para análise de uso, diagnóstico de falhas, mensagens dentro do aplicativo, gerenciamento de consentimento e exibição de anúncios.
+**Fornecimento:** automático durante o uso. Os eventos do Firebase Analytics só são enviados após o aceite.
 
-Esses serviços podem coletar e tratar dados conforme suas próprias políticas, termos, configurações e responsabilidades.
+**Retenção:** conforme os prazos definidos pelo Google/Firebase. O responsável pelo aplicativo acessa apenas relatórios e métricas no Firebase Console.
 
-Atualmente, o aplicativo utiliza os seguintes serviços:
+### Quando você usa o plano grátis: anúncios e consentimento
 
-### 6.1. Firebase Analytics
+**Dados tratados:** identificador de publicidade (quando disponível e permitido pelo dispositivo), informações técnicas e de interação com anúncios e as suas escolhas de consentimento e privacidade.
 
-Utilizado para análise de uso do aplicativo.
+**Serviços envolvidos:**
 
-Esse serviço permite compreender, de forma estatística, como o aplicativo é utilizado, quais funcionalidades são acessadas, quais eventos ocorrem no app e como a experiência pode ser melhorada.
+- **Google AdMob** — exibição, medição, limitação de frequência, prevenção de fraudes e personalização ou não personalização de anúncios, conforme suas escolhas e as políticas do Google.
+- **Google User Messaging Platform SDK — UMP** — exibição de formulários de consentimento e opções de privacidade, permitindo aceitar, recusar ou gerenciar escolhas relacionadas à publicidade, quando aplicável.
 
-O responsável pelo aplicativo acessa apenas os dados e relatórios disponibilizados no Firebase Console, como métricas, eventos, estatísticas e informações agregadas de uso.
+**Finalidade e base legal:** manter o plano grátis por meio de anúncios — **legítimo interesse** (art. 7º, IX) — e, quando exigido, personalizar anúncios — **consentimento** (art. 7º, I), que você pode revogar a qualquer momento.
 
-### 6.2. Firebase Crashlytics
+**Fornecimento:** automático no plano grátis. Usuários com assinatura Premium ativa **não visualizam anúncios**.
 
-Utilizado para identificar falhas, travamentos, erros e problemas de estabilidade do aplicativo.
+**Retenção:** conforme os prazos definidos pelo Google.
 
-Esse serviço auxilia na correção de bugs, melhoria de performance e acompanhamento da qualidade técnica do app.
+Você também pode limitar a personalização de anúncios e redefinir ou excluir o identificador de publicidade nas configurações do Android (geralmente em **Configurações > Google > Anúncios** ou **Privacidade > Anúncios**, conforme a versão do sistema) e nas configurações da sua conta Google.
 
-O responsável pelo aplicativo acessa relatórios técnicos de falhas e diagnósticos disponibilizados pela plataforma, sem acesso direto a dados pessoais identificáveis fornecidos diretamente pelo usuário.
+### Quando você assina o Premium
 
-### 6.3. Firebase In-App Messaging
+**Dados tratados:**
 
-Utilizado para exibir mensagens contextuais dentro do aplicativo.
+- **no Google Play:** os dados da compra e do pagamento, tratados pelo Google como processador do pagamento, conforme a política dele. O responsável pelo aplicativo **não tem acesso** a dados de cartão, conta bancária ou outros meios de pagamento;
+- **no servidor de verificação:** o **token de compra** gerado pelo Google Play, o identificador do produto, o motivo da verificação (compra, restauração ou abertura do aplicativo), o status da assinatura, o plano, as datas de verificação e expiração, a situação da renovação automática, a confirmação da compra, o histórico de mudanças de status e o registro das notificações recebidas do Google Play;
+- **no dispositivo:** uma cópia local do status da assinatura.
 
-Essas mensagens podem incluir avisos, comunicações, orientações, novidades ou informações relacionadas ao uso do app.
+**Como funciona:** o servidor de verificação é um servidor próprio do responsável pelo aplicativo, hospedado em provedor de infraestrutura em nuvem. Ele consulta o Google Play para confirmar o status da assinatura (ativa, em carência, cancelada, pausada, expirada etc.) e devolve ao aplicativo se o Premium está liberado, o plano e a data de expiração. O servidor também recebe do Google Play notificações sobre renovação, cancelamento ou reembolso e faz checagens periódicas. O token de compra é armazenado **criptografado** e identificado por um código irreversível (hash). Esses dados **não são associados** a nome, e-mail ou outro dado de identificação direta.
 
-Esse recurso pode utilizar eventos e informações de uso do Firebase para definir quando uma mensagem deve ser exibida dentro do aplicativo.
+**Prevenção de abuso:** para limitar tentativas excessivas, o endereço IP da conexão é convertido em um código irreversível antes de ser utilizado. **O endereço IP não é armazenado.**
 
-### 6.4. Google AdMob
+**Finalidade e base legal:** verificar a assinatura e liberar os recursos contratados — **execução de contrato** (art. 7º, V); prevenir fraudes e abuso e manter registro de auditoria das assinaturas — **legítimo interesse** (art. 7º, IX); guardar registros de contratação, quando aplicável — **cumprimento de obrigação legal ou regulatória** (art. 7º, II).
 
-Utilizado para exibição de anúncios no aplicativo.
+**Fornecimento:** voluntário, mas necessário para contratar e usar o Premium.
 
-O Google AdMob pode coletar e tratar informações necessárias para exibição, medição, limitação, prevenção de fraudes, personalização ou não personalização de anúncios, conforme as configurações do usuário, as políticas do Google e as permissões disponíveis no dispositivo.
+**Retenção:**
 
-O responsável pelo aplicativo não possui acesso direto aos dados brutos individualizados coletados pelo AdMob. O acesso se limita às métricas, relatórios e informações disponibilizadas pela plataforma.
+- dados de verificação de assinatura: enquanto a assinatura existir e por até **5 anos** após o seu encerramento, para cumprimento de obrigações legais e exercício regular de direitos;
+- registros de controle de tentativas: excluídos em até **1 dia**;
+- status local no dispositivo: apagado ao desinstalar o aplicativo ou limpar seus dados; ele permite o uso offline por um período limitado.
 
-### 6.5. Google User Messaging Platform SDK — UMP
+### Quando você entra em contato conosco
 
-Utilizado para exibir mensagens de privacidade e consentimento dentro do aplicativo, especialmente relacionadas à exibição de anúncios pelo Google AdMob.
+**Dados tratados:** o seu endereço de e-mail, o conteúdo da mensagem e outras informações que você decidir enviar — por e-mail ou pela tela **Ajuda** do aplicativo, que abre o seu aplicativo de e-mail.
 
-O UMP pode ser usado para solicitar, registrar e atualizar as escolhas de privacidade do usuário, quando aplicável, incluindo preferências relacionadas à personalização de anúncios e demais opções exigidas pelas políticas do Google e pela legislação aplicável.
+**Finalidade e base legal:** responder à sua solicitação — **legítimo interesse** (art. 7º, IX) e, quando se tratar de pedido sobre seus dados, **cumprimento de obrigação legal** (art. 7º, II).
 
-O responsável pelo aplicativo não utiliza o UMP para identificar diretamente o usuário. O recurso é utilizado para apresentar formulários de consentimento e permitir que o usuário gerencie determinadas opções de privacidade, conforme disponibilidade e regras da plataforma.
+**Fornecimento:** voluntário, mas necessário para que possamos responder.
 
----
+**Retenção:** pelo tempo necessário para atender ao pedido e, quando aplicável, até o fim dos prazos legais relacionados ao assunto.
 
-## 7. Finalidades do tratamento
+## Operadores, compartilhamento e transferência internacional
 
-As informações tratadas no contexto do aplicativo podem ser utilizadas, diretamente pelo app ou por serviços de terceiros integrados, para as seguintes finalidades:
+O aplicativo **não vende dados pessoais**. Para que o aplicativo funcione, alguns tratamentos são realizados por fornecedores que atuam conforme suas próprias políticas ou em nome do responsável pelo aplicativo. Os destinatários variam conforme a situação de uso:
 
-- permitir o funcionamento adequado do aplicativo;
-- salvar e organizar listas de compras criadas pelo usuário;
-- melhorar a experiência de uso;
-- analisar métricas agregadas de utilização;
-- compreender o desempenho geral das funcionalidades;
-- identificar falhas, travamentos e problemas técnicos;
-- corrigir bugs e melhorar a estabilidade do aplicativo;
-- exibir mensagens contextuais dentro do app;
-- exibir mensagens de privacidade e consentimento;
-- registrar e respeitar escolhas de privacidade do usuário, quando aplicável;
-- permitir o gerenciamento de preferências relacionadas à personalização de anúncios;
-- exibir anúncios por meio do Google AdMob;
-- medir desempenho de anúncios;
-- prevenir fraudes, abusos ou uso indevido dos serviços de publicidade;
-- cumprir obrigações legais, regulatórias ou solicitações de autoridades competentes, quando aplicável.
+- **uso do aplicativo:** Google/Firebase (Firebase Analytics, Firebase Crashlytics e Firebase In-App Messaging), para análise de uso, diagnóstico e mensagens no aplicativo;
+- **plano grátis:** Google (Google AdMob e Google User Messaging Platform SDK — UMP), para anúncios e gerenciamento de consentimento;
+- **assinatura Premium:** Google Play, para processamento do pagamento, gestão da assinatura e envio de notificações de mudança de status; e o **provedor de infraestrutura em nuvem** que hospeda o servidor de verificação, na condição de operador, apenas para armazenar e processar os dados de verificação descritos nesta Política;
+- **importação de nota fiscal:** Google ML Kit / Google Play Services, para escaneamento e reconhecimento de texto realizados no próprio dispositivo;
+- **backup:** o serviço de armazenamento que você escolher, quando escolher uma pasta em nuvem;
+- **contato:** o provedor de e-mail utilizado para receber e responder às mensagens.
 
----
+Também poderemos compartilhar informações com autoridades públicas ou judiciais quando necessário para cumprir obrigação legal, ordem judicial ou para proteger direitos do responsável pelo aplicativo, dos usuários ou de terceiros.
 
-## 8. Bases legais utilizadas
+**Transferência internacional:** os serviços do Google/Firebase, o Google Play e o provedor de infraestrutura podem armazenar ou processar dados em servidores localizados fora do Brasil. Nesses casos, a transferência é realizada conforme as hipóteses do art. 33 da LGPD, com fornecedores que adotam mecanismos contratuais e medidas de segurança e proteção de dados.
 
-Nos termos da LGPD, o tratamento de dados pessoais pode se apoiar em diferentes bases legais, conforme a finalidade.
+## Segurança
 
-No contexto do aplicativo **Lista de Compras**, as bases legais mais relevantes podem incluir:
+Adotamos medidas técnicas e administrativas razoáveis para proteger os dados contra acesso não autorizado, perda, alteração ou divulgação indevida, compatíveis com o porte e a natureza do aplicativo:
 
-**Execução de contrato ou procedimentos preliminares:** quando o tratamento for necessário para disponibilizar as funcionalidades principais do aplicativo ao usuário.
+- coleta limitada ao necessário e processamento no próprio dispositivo sempre que possível;
+- comunicação com o servidor de verificação por conexão criptografada (HTTPS);
+- tokens de compra armazenados criptografados, endereço IP convertido em código irreversível e acesso aos dados de assinatura restrito ao próprio serviço de verificação;
+- acesso restrito aos painéis das plataformas utilizadas;
+- revisão periódica das integrações e atualização do aplicativo e de suas dependências;
+- acompanhamento de falhas, erros e problemas de estabilidade.
 
-**Legítimo interesse:** para melhoria do aplicativo, análise de uso, segurança, prevenção de fraudes, diagnóstico de falhas, estabilidade e performance, sempre respeitando os direitos e liberdades fundamentais do usuário.
+Os dados de pagamento são tratados exclusivamente pelo Google Play. Links ou anúncios de terceiros levam a serviços com práticas próprias, que recomendamos conhecer antes de fornecer dados.
 
-**Consentimento:** quando exigido para determinadas finalidades, como personalização de anúncios, exibição de mensagens de consentimento, envio de comunicações específicas ou outras escolhas de privacidade aplicáveis.
+Nenhum sistema é totalmente imune a riscos. Caso ocorra um incidente de segurança que possa acarretar risco ou dano relevante aos titulares, adotaremos as medidas de avaliação e mitigação cabíveis e faremos a comunicação aos titulares afetados e à ANPD, quando exigido pela legislação. Recomendamos manter o dispositivo atualizado e instalar o aplicativo apenas de fontes confiáveis.
 
-**Cumprimento de obrigação legal ou regulatória:** quando houver necessidade de atender normas legais, determinações de autoridades ou obrigações regulatórias.
+## Seus direitos
 
-Quando determinada atividade depender de consentimento, o usuário poderá revogá-lo conforme os meios disponíveis no aplicativo, nas configurações do dispositivo, nas ferramentas dos serviços de terceiros ou por contato pelo e-mail informado nesta Política.
+Nos termos do art. 18 da LGPD, você pode solicitar:
 
----
-
-## 9. Compartilhamento de dados
-
-O aplicativo **Lista de Compras** não vende dados pessoais dos usuários.
-
-O responsável pelo aplicativo também não compartilha diretamente dados pessoais identificáveis, como nome, e-mail, CPF, telefone ou endereço, pois essas informações não são solicitadas diretamente pelo aplicativo.
-
-No entanto, o aplicativo utiliza serviços de terceiros que podem coletar e tratar determinadas informações técnicas, de uso, diagnóstico, publicidade e preferências de consentimento/privacidade para viabilizar suas respectivas finalidades.
-
-Esses serviços incluem:
-
-- **Firebase Analytics**, para análise de uso e métricas do aplicativo;
-- **Firebase Crashlytics**, para diagnóstico de falhas, erros e travamentos;
-- **Firebase In-App Messaging**, para exibição de mensagens contextuais dentro do app;
-- **Google AdMob**, para exibição, medição, limitação, personalização ou não personalização de anúncios;
-- **Google User Messaging Platform SDK — UMP**, para exibição de mensagens de privacidade, coleta/atualização de consentimento e gerenciamento de preferências relacionadas a anúncios e privacidade.
-
-O tratamento realizado por esses terceiros ocorre conforme suas próprias políticas, termos, configurações e responsabilidades.
-
-Também poderemos compartilhar informações quando necessário para cumprir obrigação legal, ordem judicial, solicitação de autoridade competente ou para proteger direitos do responsável pelo aplicativo, dos usuários ou de terceiros.
-
----
-
-## 10. Transferência internacional de dados
-
-Alguns serviços utilizados pelo aplicativo, especialmente serviços fornecidos pelo Google/Firebase, podem armazenar ou processar dados em servidores localizados fora do Brasil.
-
-Nesses casos, a transferência internacional de dados poderá ocorrer conforme as hipóteses permitidas pela LGPD e de acordo com os mecanismos, contratos, políticas e medidas de segurança adotados pelos respectivos fornecedores.
-
----
-
-## 11. Retenção e eliminação de dados
-
-As informações tratadas no contexto do aplicativo serão mantidas somente pelo tempo necessário para cumprir as finalidades descritas nesta Política, respeitando obrigações legais, regulatórias, contratuais ou interesses legítimos aplicáveis.
-
-Dados inseridos pelo usuário e armazenados localmente no dispositivo, como itens da lista de compras, podem ser excluídos pelo próprio usuário ao apagar os registros dentro do aplicativo ou ao desinstalar o app, conforme o funcionamento do sistema operacional.
-
-Dados tratados por serviços de terceiros, como Firebase, Google AdMob e Google User Messaging Platform SDK — UMP, seguem os prazos, critérios e mecanismos de retenção definidos pelas próprias plataformas.
-
----
-
-## 12. Segurança das informações
-
-Adotamos medidas técnicas e administrativas razoáveis para proteger as informações tratadas no contexto do aplicativo contra acessos não autorizados, perda, alteração, divulgação indevida ou qualquer forma de tratamento inadequado.
-
-Entre as práticas adotadas ou recomendadas estão:
-
-- limitação da coleta de dados ao necessário para as finalidades informadas;
-- uso de serviços reconhecidos de análise, diagnóstico, consentimento e publicidade;
-- revisão periódica das integrações utilizadas;
-- atualização do aplicativo e de suas dependências;
-- restrição de acesso aos painéis e plataformas utilizados;
-- acompanhamento de falhas, erros e problemas de estabilidade;
-- adoção de medidas compatíveis com o porte, finalidade e natureza do aplicativo.
-
-Apesar dos esforços de segurança, nenhum sistema é completamente imune a riscos. Por isso, recomendamos que o usuário mantenha seu dispositivo atualizado e utilize fontes confiáveis para instalação do aplicativo.
-
----
-
-## 13. Direitos do usuário
-
-Nos termos da LGPD, o usuário, enquanto titular de dados pessoais, pode solicitar:
-
-- confirmação da existência de tratamento de dados;
-- acesso aos dados pessoais tratados, quando aplicável;
+- confirmação da existência de tratamento e acesso aos seus dados;
 - correção de dados incompletos, inexatos ou desatualizados;
 - anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a LGPD;
-- informação sobre o compartilhamento de dados com terceiros;
-- revogação do consentimento, quando o tratamento se basear nessa hipótese;
-- oposição ao tratamento, quando aplicável;
-- revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais, quando aplicável.
+- portabilidade dos dados, conforme a regulamentação aplicável;
+- eliminação dos dados tratados com base no consentimento;
+- informação sobre as entidades com as quais seus dados são compartilhados e sobre a possibilidade de não fornecer consentimento e suas consequências;
+- revogação do consentimento, sem afetar o tratamento realizado antes dela;
+- oposição a tratamento realizado em desconformidade com a LGPD;
+- revisão de decisões tomadas unicamente com base em tratamento automatizado, quando aplicável.
 
-Para exercer seus direitos, o usuário pode entrar em contato pelo e-mail:
+Para exercer seus direitos, envie um e-mail para **hello@alvarenga.dev**. Poderemos pedir informações mínimas para confirmar sua identidade e atender o pedido com segurança. Como o aplicativo não utiliza conta ou login, para solicitações sobre dados de assinatura pode ser necessário informar o **ID do pedido do Google Play** (enviado pelo Google por e-mail após a compra), para localizar o registro correspondente.
 
-**hello@alvarenga.dev**
+Os dados que ficam apenas no seu dispositivo podem ser consultados, corrigidos e apagados por você diretamente no aplicativo. Alguns dados são tratados diretamente por serviços de terceiros, como Google/Firebase e Google Play; nesses casos, o atendimento completo também pode depender das ferramentas e canais desses serviços.
 
-A solicitação poderá exigir informações mínimas para confirmação da identidade do solicitante e para viabilizar o atendimento seguro do pedido.
+Se entender que seus dados estão sendo tratados de forma irregular, entre em contato conosco. Você também tem o direito de apresentar petição à **Autoridade Nacional de Proteção de Dados — ANPD**.
 
-É importante observar que, em alguns casos, determinados dados são tratados diretamente por serviços de terceiros, como Google/Firebase. Nessas situações, o atendimento completo da solicitação poderá depender também dos mecanismos, painéis e canais disponibilizados por esses próprios serviços.
+## Permissões do dispositivo e SDKs
 
----
+O aplicativo não utiliza cookies de navegador. Em vez disso, utiliza os SDKs de terceiros descritos nesta Política, que podem usar identificadores técnicos e de publicidade, e solicita apenas as permissões necessárias para recursos específicos:
 
-## 14. Crianças e adolescentes
+- **Microfone:** solicitado apenas quando você escolhe ditar itens por voz. O reconhecimento é feito no dispositivo, e o áudio não é armazenado nem enviado.
+- **Notificações:** usadas para avisos do aplicativo, alertas de reposição da despensa e lembretes de backup.
+- **Acesso a pastas escolhidas por você:** usado apenas para salvar e restaurar backups na pasta selecionada.
+- **Captura de documentos:** feita pelo scanner do Google Play Services ao importar uma nota fiscal; o aplicativo não solicita diretamente a permissão de câmera.
 
-O aplicativo **Lista de Compras** não é direcionado especificamente a crianças ou adolescentes.
+Você pode revogar permissões a qualquer momento nas configurações do Android; os recursos que dependem delas deixarão de funcionar.
 
-O aplicativo também não solicita intencionalmente dados pessoais de menores de idade.
+## Crianças e adolescentes
 
-Caso seja identificado tratamento indevido de dados de crianças ou adolescentes, serão adotadas as medidas cabíveis, observando as regras aplicáveis da LGPD e o princípio do melhor interesse da criança e do adolescente.
+O aplicativo não é direcionado a crianças ou adolescentes e não solicita intencionalmente dados pessoais de menores de idade. Se for identificado tratamento indevido desses dados, adotaremos as medidas cabíveis, observando a LGPD e o melhor interesse da criança e do adolescente. Pais ou responsáveis podem entrar em contato pelo e-mail desta Política.
 
-Pais ou responsáveis legais que identifiquem eventual tratamento indevido podem entrar em contato pelo e-mail informado nesta Política.
+## Vigência e alterações desta Política
 
----
+Esta Política reflete o funcionamento do aplicativo a partir da versão 6.1.4. Ela será revisada sempre que novos recursos, serviços de terceiros, permissões ou formas de tratamento de dados forem adicionados, e a data de "Última atualização" será alterada.
 
-## 15. Permissões do dispositivo
+Alterações relevantes serão comunicadas no próprio aplicativo, nesta página ou na loja de aplicativos e, quando necessário, o novo aceite será solicitado na abertura do aplicativo.
 
-O aplicativo poderá solicitar apenas permissões necessárias para seu funcionamento ou para recursos específicos disponíveis ao usuário.
+## Contato
 
-Caso novas permissões sejam adicionadas em versões futuras, esta Política poderá ser atualizada para refletir a finalidade de uso dessas permissões.
+**Lucas Alvarenga** — controlador e encarregado pelo tratamento de dados  
+**E-mail:** hello@alvarenga.dev  
+**Site:** alvarenga.dev
 
----
-
-## 16. Personalização de anúncios e consentimento
-
-O aplicativo utiliza o **Google AdMob** para exibição de anúncios.
-
-Para gerenciar mensagens de privacidade, consentimento e preferências relacionadas à exibição de anúncios, o aplicativo utiliza o **Google User Messaging Platform SDK — UMP**.
-
-Quando aplicável, o UMP poderá exibir ao usuário um formulário de consentimento ou opções de privacidade, permitindo aceitar, recusar ou gerenciar determinadas escolhas relacionadas à personalização de anúncios e ao tratamento de dados para publicidade.
-
-A personalização de anúncios pode depender das configurações do dispositivo, da conta Google, das permissões disponíveis, das escolhas feitas pelo usuário no formulário de consentimento e das políticas do Google.
-
-O usuário também pode gerenciar ou limitar a personalização de anúncios nas configurações do próprio dispositivo Android e/ou nas configurações de privacidade da conta Google.
-
-No Android, as opções podem variar conforme a versão do sistema, mas geralmente estão disponíveis em áreas como:
-
-**Configurações > Google > Anúncios**
-
-ou em menus relacionados a:
-
-**Privacidade > Anúncios**
-
-Nessas configurações, o usuário poderá encontrar opções para redefinir, excluir ou limitar o uso do identificador de publicidade, conforme disponível em seu dispositivo.
-
----
-
-## 17. Incidentes de segurança
-
-Caso ocorra incidente de segurança que possa acarretar risco ou dano relevante aos titulares de dados pessoais, serão adotadas medidas cabíveis para avaliação, mitigação e comunicação, quando aplicável, aos titulares afetados e à Autoridade Nacional de Proteção de Dados — ANPD, nos termos da legislação vigente.
-
----
-
-## 18. Alterações nesta Política
-
-Esta Política de Privacidade poderá ser atualizada periodicamente para refletir mudanças no aplicativo, nas funcionalidades oferecidas, nos serviços de terceiros utilizados, em requisitos legais ou em práticas de privacidade.
-
-Quando houver alterações relevantes, poderemos informar os usuários por meio do próprio aplicativo, da página de publicação da política, da loja de aplicativos ou por outros meios adequados.
-
-Recomendamos que o usuário revise esta Política periodicamente.
-
----
-
-## 19. Contato
-
-Em caso de dúvidas, solicitações, reclamações ou pedidos relacionados à privacidade e proteção de dados pessoais, entre em contato pelo e-mail:
-
-**hello@alvarenga.dev**
-
----
-
-## 20. Ciência do usuário
-
-Ao utilizar o aplicativo **Lista de Compras**, você declara estar ciente desta Política de Privacidade e das práticas de tratamento de dados aqui descritas.
-
-Quando a legislação exigir consentimento específico para determinada finalidade, esse consentimento será solicitado de forma apropriada e poderá ser revogado pelo usuário, observadas as limitações técnicas e legais aplicáveis.
-
----
-
-## Observação importante
-
-Esta Política foi elaborada com base nas informações atualmente disponíveis sobre o funcionamento do aplicativo e os serviços utilizados. Caso novos recursos, SDKs, permissões, integrações, sincronização em nuvem, login, backup, compartilhamento de listas ou coleta direta de dados pessoais sejam adicionados no futuro, esta Política deverá ser revisada e atualizada.
+Você também pode falar conosco pela tela **Ajuda** do aplicativo.
