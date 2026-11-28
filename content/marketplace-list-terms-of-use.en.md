@@ -208,7 +208,7 @@ Paragraphs are numbered in sequence to make them easier to look up and to refer 
 
 ---
 
-**Version 2.0 — November 17, 2026.** Covers the app from version 6.1.0 onward.
+**Version 2.0 — November 17, 2026.** Covers the app from version 6.1.4 onward.
 
 This is a translation of the original Portuguese version. If this version differs from the Portuguese version, the Portuguese version will prevail only to the extent that the difference results from a translation error, unless otherwise provided by law.
 

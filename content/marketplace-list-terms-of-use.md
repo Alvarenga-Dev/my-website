@@ -208,6 +208,6 @@ Os parágrafos são numerados em sequência para facilitar a consulta e as refer
 
 ---
 
-**Versão 2.0 — 17 de novembro de 2026.** Abrange o aplicativo a partir da versão 6.1.0.
+**Versão 2.0 — 17 de novembro de 2026.** Abrange o aplicativo a partir da versão 6.1.4.
 
 © 2026 Lucas Alvarenga — alvarenga.dev.

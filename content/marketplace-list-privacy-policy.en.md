@@ -1,7 +1,7 @@
 # Privacy Policy — Lista de Compras
 
 **Effective date:** July 16, 2025  
-**Last updated:** November 17, 2026 (app version 6.1.0 and later)
+**Last updated:** November 17, 2026 (app version 6.1.4 and later)
 
 ## Introduction
 
@@ -210,7 +210,7 @@ The app is not directed at children or adolescents and does not knowingly reques
 
 ## Validity and changes to this Policy
 
-This Policy reflects how the app works from version 6.1.0 onward. It will be reviewed whenever new features, third-party services, permissions or forms of data processing are added, and the "Last updated" date will be changed.
+This Policy reflects how the app works from version 6.1.4 onward. It will be reviewed whenever new features, third-party services, permissions or forms of data processing are added, and the "Last updated" date will be changed.
 
 Relevant changes will be communicated in the app itself, on this page or in the app store and, when necessary, a new acceptance will be requested when the app is opened.
 

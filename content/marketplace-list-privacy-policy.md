@@ -1,7 +1,7 @@
 # Política de Privacidade — Lista de Compras
 
 **Data de vigência:** 16/07/2025  
-**Última atualização:** 17/11/2026 (aplicativo a partir da versão 6.1.0)
+**Última atualização:** 17/11/2026 (aplicativo a partir da versão 6.1.4)
 
 ## Introdução
 
@@ -210,7 +210,7 @@ O aplicativo não é direcionado a crianças ou adolescentes e não solicita int
 
 ## Vigência e alterações desta Política
 
-Esta Política reflete o funcionamento do aplicativo a partir da versão 6.1.0. Ela será revisada sempre que novos recursos, serviços de terceiros, permissões ou formas de tratamento de dados forem adicionados, e a data de "Última atualização" será alterada.
+Esta Política reflete o funcionamento do aplicativo a partir da versão 6.1.4. Ela será revisada sempre que novos recursos, serviços de terceiros, permissões ou formas de tratamento de dados forem adicionados, e a data de "Última atualização" será alterada.
 
 Alterações relevantes serão comunicadas no próprio aplicativo, nesta página ou na loja de aplicativos e, quando necessário, o novo aceite será solicitado na abertura do aplicativo.
 

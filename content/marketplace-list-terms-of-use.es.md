@@ -208,7 +208,7 @@ Los párrafos están numerados de forma consecutiva para facilitar la consulta y
 
 ---
 
-**Versión 2.0 — 17 de noviembre de 2026.** Abarca la aplicación a partir de la versión 6.1.0.
+**Versión 2.0 — 17 de noviembre de 2026.** Abarca la aplicación a partir de la versión 6.1.4.
 
 Esta es una traducción de la versión original en portugués. Si esta versión difiere de la versión en portugués, la versión en portugués prevalecerá solo en la medida en que la diferencia se deba a un error de traducción, salvo disposición legal en contrario.
 
