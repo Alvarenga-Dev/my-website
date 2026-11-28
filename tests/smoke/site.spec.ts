@@ -101,44 +101,87 @@ for (const locale of ['pt', 'en']) {
   });
 }
 
-for (const locale of ['pt', 'en']) {
-  for (const legalDocument of [
-    { path: 'politica-de-privacidade', title: 'Política de Privacidade — Lista de Compras', sections: 21, updatedAt: '27/04/2026' },
-    { path: 'termos-de-uso', title: 'Termos de Uso — Lista de Compras', sections: 13, updatedAt: '29 de outubro de 2026' },
-  ] as const) {
-    test(`documento ${legalDocument.path} do Marketplace List acessível a partir de ${locale}`, async ({ page }) => {
+const marketplaceLegalDocuments = {
+  pt: {
+    lang: 'pt-BR', contentsLabel: 'Nesta página', languageNavLabel: 'Idioma do documento', backLocale: 'pt', privacyLinkName: 'Política de Privacidade',
+    privacy: { title: 'Política de Privacidade — Lista de Compras', updatedAt: '17/11/2026' },
+    terms: { title: 'Termos de Uso — Lista de Compras', updatedAt: '17 de novembro de 2026' },
+  },
+  en: {
+    lang: 'en', contentsLabel: 'On this page', languageNavLabel: 'Document language', backLocale: 'en', privacyLinkName: 'Privacy Policy',
+    privacy: { title: 'Privacy Policy — Lista de Compras', updatedAt: 'November 17, 2026' },
+    terms: { title: 'Terms of Use — Lista de Compras', updatedAt: 'November 17, 2026' },
+  },
+  es: {
+    lang: 'es', contentsLabel: 'En esta página', languageNavLabel: 'Idioma del documento', backLocale: 'en', privacyLinkName: 'Política de Privacidad',
+    privacy: { title: 'Política de Privacidad — Lista de Compras', updatedAt: '17 de noviembre de 2026' },
+    terms: { title: 'Términos de Uso — Lista de Compras', updatedAt: '17 de noviembre de 2026' },
+  },
+} as const;
+const marketplaceLegalPaths = [
+  { type: 'privacy', path: 'politica-de-privacidade', sections: 10 },
+  { type: 'terms', path: 'termos-de-uso', sections: 10 },
+] as const;
+
+for (const locale of ['pt', 'en'] as const) {
+  test(`apresentação do Marketplace List em ${locale} aponta para os documentos legais no mesmo idioma`, async ({ page }) => {
+    await page.goto(`/${locale}/marketplace-list`);
+    const legalNavigation = page.getByRole('navigation', { name: locale === 'pt' ? 'Informações legais do aplicativo' : 'App legal information' });
+    for (const legalDocument of marketplaceLegalPaths) {
+      await expect(legalNavigation.locator(`a[href="/${locale}/marketplace-list/${legalDocument.path}"]`)).toBeVisible();
+    }
+    await legalNavigation.locator(`a[href="/${locale}/marketplace-list/termos-de-uso"]`).click();
+    await expect(page).toHaveURL(new RegExp(`/${locale}/marketplace-list/termos-de-uso$`));
+    await expect(page.getByRole('heading', { level: 1, name: marketplaceLegalDocuments[locale].terms.title, exact: true })).toBeVisible();
+  });
+}
+
+for (const language of ['pt', 'en', 'es'] as const) {
+  for (const legalDocument of marketplaceLegalPaths) {
+    test(`documento ${legalDocument.path} do Marketplace List em ${language}`, async ({ page }) => {
+      const copy = marketplaceLegalDocuments[language];
+      const documentCopy = copy[legalDocument.type];
       const runtimeErrors: string[] = [];
       page.on('pageerror', error => runtimeErrors.push(error.message));
-      await page.goto(`/${locale}/marketplace-list`);
-      const legalNavigation = page.getByRole('navigation', { name: locale === 'pt' ? 'Informações legais do aplicativo' : 'App legal information' });
-      const documentLink = legalNavigation.locator(`a[href="/pt/marketplace-list/${legalDocument.path}"]`);
-      await expect(documentLink).toBeVisible();
-      await documentLink.click();
-      await expect(page).toHaveURL(new RegExp(`/pt/marketplace-list/${legalDocument.path}$`));
-      await expect(page.getByRole('heading', { level: 1, name: legalDocument.title, exact: true })).toBeVisible();
-      await expect(page.locator('main')).toHaveAttribute('lang', 'pt-BR');
-      await expect(page.locator('article')).toContainText(legalDocument.updatedAt);
-      const contents = page.getByRole('navigation', { name: 'Nesta página' });
+      await page.goto(`/${language}/marketplace-list/${legalDocument.path}`);
+      await expect(page.getByRole('heading', { level: 1, name: documentCopy.title, exact: true })).toBeVisible();
+      await expect(page.locator('main')).toHaveAttribute('lang', copy.lang);
+      await expect(page.locator('article')).toContainText(documentCopy.updatedAt);
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://www.alvarenga.dev/${language}/marketplace-list/${legalDocument.path}`);
+      for (const alternateLanguage of ['pt', 'en', 'es'] as const) {
+        await expect(page.locator(`link[rel="alternate"][hreflang="${marketplaceLegalDocuments[alternateLanguage].lang}"]`)).toHaveAttribute('href', `https://www.alvarenga.dev/${alternateLanguage}/marketplace-list/${legalDocument.path}`);
+      }
+
+      const languageNavigation = page.getByRole('navigation', { name: copy.languageNavLabel });
+      await expect(languageNavigation.getByRole('link')).toHaveCount(3);
+      await expect(languageNavigation.locator('a[aria-current="page"]')).toHaveAttribute('href', `/${language}/marketplace-list/${legalDocument.path}`);
+
+      const contents = page.getByRole('navigation', { name: copy.contentsLabel });
       await expect(contents.getByRole('link')).toHaveCount(legalDocument.sections);
       expect(await contents.locator('a').evaluateAll(links => links.every(link => !!document.getElementById((link as HTMLAnchorElement).hash.slice(1))))).toBe(true);
       await contents.getByRole('link').first().click();
       await expect(page.locator('article h2').first()).toBeInViewport();
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 
-      if (legalDocument.path === 'termos-de-uso') {
-        await page.getByRole('link', { name: 'Política de Privacidade', exact: true }).click();
-        await expect(page).toHaveURL(/\/pt\/marketplace-list\/politica-de-privacidade$/);
+      if (legalDocument.type === 'terms') {
+        // Paragraphs are numbered in sequence across sections, so each list must keep its start number.
+        await expect(page.locator('article ol').last()).toHaveAttribute('start', '59');
+        await page.locator('article').getByRole('link', { name: copy.privacyLinkName, exact: true }).click();
+        await expect(page).toHaveURL(new RegExp(`/${language}/marketplace-list/politica-de-privacidade$`));
+        await expect(page.getByRole('heading', { level: 1, name: copy.privacy.title, exact: true })).toBeVisible();
       }
-      // Legal copy stays in Portuguese even when a localized URL is opened directly.
-      await page.goto(`/${locale}/marketplace-list/${legalDocument.path}`);
-      await expect(page.locator('main')).toHaveAttribute('lang', 'pt-BR');
-      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://www.alvarenga.dev/pt/marketplace-list/${legalDocument.path}`);
-      await page.locator('header').getByRole('link').click();
-      await expect(page).toHaveURL(new RegExp(`/${locale}/marketplace-list$`));
+
+      await page.locator('header').getByRole('link').first().click();
+      await expect(page).toHaveURL(new RegExp(`/${copy.backLocale}/marketplace-list$`));
       expect(runtimeErrors).toEqual([]);
     });
   }
 }
+
+test('rotas em espanhol existem apenas para os documentos legais do Marketplace List', async ({ page }) => {
+  const response = await page.goto('/es/marketplace-list');
+  expect(response?.status()).toBe(404);
+});
 
 test('documentos do OddWord mantêm índice, tabelas e retorno ao jogo', async ({ page }) => {
   for (const documentPath of ['politica-de-privacidade', 'termos-de-uso']) {
